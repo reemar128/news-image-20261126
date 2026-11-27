@@ -1,8 +1,8 @@
 # Thursday 26 November 2026 — the world in one day, 32 stories
 
-[![Rank](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
-[![Submissions](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/submissions.svg)](https://make.fun/bounty/news-image-20261126)
-[![Result](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/result.svg)](https://make.fun/bounty/news-image-20261126)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 An entry for the make.fun bounty
 [news-image-20261126](https://make.fun/bounty/news-image-20261126):
