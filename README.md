@@ -1,61 +1,80 @@
-# news-image-20261126
+# Thursday 26 November 2026 — the world in one day, 36 stories
 
-[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![rank](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![reward](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![Competition](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![Rank](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![Reward](https://make.fun/badge/news-image-20261126/reemar128/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
-Sum up 26 November's world news in one image — make.fun bounty entry (v2, winner-formula rebuild).
+A make.fun bounty entry: one image summing up Thursday 26 November 2026's
+world news. 36 verified stories, 9 regions, 15 sources, 17 fields. 13 stories
+are illustrated with scenes drawn in code (flat vector art — no photos, no AI
+renders). Every story carries its source and a status label; the red DATE CHECK
+box names the stories that were left out, with their real dates.
 
-## Run it
+## How to run
 
 ```sh
-python3 build_image.py
-python3 main.py
+python3 build_image.py   # writes entry.png (1024x1024, deterministic)
+python3 main.py          # copies entry.png to $MAKEFUN_OUTPUT_DIR/entry.png
 ```
 
-`build_image.py` draws the 1024×1024 front page with Pillow (stdlib + Pillow only, no network, deterministic — two runs produce identical bytes). `main.py` copies `entry.png` to `$MAKEFUN_OUTPUT_DIR/entry.png` (default `/output/entry.png`).
+Requires Python 3 with Pillow. No network access, no timestamps, no randomness:
+two runs produce byte-identical output.
 
-## The 32 stories (Thursday 26 November 2026)
+## The 36 stories
 
-All verified against Reuters, AP, BBC, AFP, Guardian, Kyiv Independent, The Times, UEFA and other named outlets. Every story on the page carries its source and a status label (OFFICIAL / CONFIRMED / REPORTED / CLAIM).
-
-1. West Java gold mine toll: 13 dead, 13 still trapped — Reuters · CONFIRMED
-2. Bank of Korea raises base rate 25bps to 3.25%; 2026 growth forecast 3.9% — Reuters · OFFICIAL
-3. Asian shares bounce: Nikkei +1.6%, Kospi +1.9% — Reuters · REPORTED
-4. Oil rises: Brent $94.71, WTI $84.03; no WTI settlement (Thanksgiving) — Reuters · REPORTED
-5. Nor'easter batters US East Coast; NYC high-wind warning, gusts to 60 mph — NWS / USA Today · AFP · CONFIRMED
-6. California king tides flooding warning — BBC · REPORTED
-7. US officials divided over Chinese spying allegations after Jensen Huang's Nvidia return — Reuters · REPORTED
-8. India Supreme Court tightens food warning labels — Reuters · OFFICIAL
-9. UK set to publish new EU treaties, 10-year termination clause — BBC · OFFICIAL
-10. Six consecutive days 2°C above pre-industrial (global record streak) — Guardian · CONFIRMED
+1. West Java gold-mine toll climbs to 13 dead, 13 still trapped — Reuters · CONFIRMED
+2. Bank of Korea raises base rate to 3.25% — Reuters · OFFICIAL
+3. Asian shares bounce: Nikkei +1.6% — Reuters · REPORTED
+4. Oil rises as supply fears grow — Reuters · REPORTED
+5. Nor'easter slams the East Coast on Thanksgiving — NWS · USA Today · AFP · CONFIRMED
+6. King tides threaten Thanksgiving flooding in California — BBC · REPORTED
+7. US officials split over China spying claims — Reuters · REPORTED
+8. India tightens food warning labels — Reuters · OFFICIAL
+9. UK to publish new EU treaties — BBC · OFFICIAL
+10. Six days 2°C above pre-industrial — Guardian · CONFIRMED
 11. Duran Duran guitarist Andy Taylor dies at 65 — BBC · AP · CONFIRMED
 12. Steelers cut Aaron Rodgers — AP · CONFIRMED
 13. Jolie–Pitt settle French winery battle — BBC · CONFIRMED
-14. Trump's accounts traded Nvidia 44 times this year — BBC · REPORTED
+14. Trump's accounts traded Nvidia 44 times — BBC · REPORTED
 15. BBC appeals Trump's $10bn lawsuit ruling — BBC · OFFICIAL
 16. UK Met Office: fewer frosts, more hot days — BBC · OFFICIAL
-17. Ukrainian drones hit Nevinnomyssk Azot fertilizer plant overnight into Thu — Kyiv Independent · REPORTED
-18. Gaza overnight strikes, 9 killed incl. Hamas deputy education minister Abu Nada — Reuters · CONFIRMED
-19. Russia overnight attack into Thu: 113 drones, 87 downed, 2 killed in Kharkiv — Ukrainian Air Force · OFFICIAL
-20. Two grain ships hit near Odesa (100,000+ tonnes) — Reuters · CONFIRMED
-21. North Korea suspends military support to Russia per HUR — "Ukraine says" · Kyiv Independent · CLAIM
-22. Kremlin accuses Ukraine of spreading war to Mediterranean/Baltic — Reuters · REPORTED
-23. Cologne synagogue plot arrests (two Iraqi nationals) — Reuters · OFFICIAL
-24. EU €1.6tn budget / Ukraine financing summit — Reuters · REPORTED
-25. Dutch chip-curbs warning (MATCH Act) — Reuters · REPORTED
-26. London Tube strike (RMT 24h) — The Times · REPORTED
-27. Italy asks Germany to intervene over Henkel Ferentino closure — Reuters · REPORTED
-28. Pakistan–Saudi–Turkey defence meeting announcement (Islamabad 27–28 Nov) — Reuters · REPORTED
-29. NFL Thanksgiving: Bears beat Lions 39–35 — Reuters · AP · CONFIRMED
-30. NFL Thanksgiving: Eagles beat Cowboys 39–38 — NY Post · CONFIRMED
-31. UEFA Europa League Matchday 5, all 18 games final — UEFA · OFFICIAL
-32. Trump Thanksgiving Truth Social post — Reuters · CONFIRMED
+17. Ukrainian drones hit Azot plant — Kyiv Independent · REPORTED
+18. Gaza overnight strikes kill nine — Reuters · CONFIRMED
+19. Russia fires 113 drones overnight — Ukrainian Air Force · OFFICIAL
+20. Two grain ships hit near Odesa — Reuters · CONFIRMED
+21. North Korea halts arms aid to Russia — Kyiv Independent · CLAIM
+22. Kremlin accuses Ukraine of widening war — Reuters · REPORTED
+23. Two held over synagogue bomb plot in Cologne — Reuters · OFFICIAL
+24. EU wrestles over €1.6tn budget — Reuters · REPORTED
+25. Dutch warn over US chip-curbs bill — Reuters · REPORTED
+26. London Tube strike: no service after 21:00 — The Times · OFFICIAL
+27. Italy asks Berlin to step in over Henkel — Reuters · REPORTED
+28. Pakistan–Saudi–Turkey talks set — Reuters · REPORTED
+29. Bears beat Lions 39–35 — Reuters · CONFIRMED
+30. Eagles beat Cowboys 39–38 — NY Post · CONFIRMED
+31. Europa League: all 18 games final — UEFA · OFFICIAL
+32. Trump's Thanksgiving tirade — Reuters · CONFIRMED
+33. Bills stun Chiefs 13–10 in freezing rain — Reuters · AP · CONFIRMED
+34. Texas Tech 48–27 TCU, title game next — AP · CONFIRMED
+35. Iranian drones kill two Italians in Kuwait — Reuters · CLAIM
+36. Lula picks Trabuco as finance minister — Reuters · CONFIRMED
 
-## Design
+## Labels
 
-Winner-formula front page: masthead + italic deck of the top 3 stories, stat strip (32 stories · 8 regions · 15 sources · 17 fields) + region bar, 13 drawn vector scenes (3 big features + 10 small cards, all drawn in code — never photos or AI images), UTC timeline, pinned world map (13 pins, numbered by story), numbered list 14–32 in reading order with source + status, named DATE CHECK box listing stories excluded with their real dates, and a footer with the label legend. Scenes are drawn illustrations, not photographs.
+OFFICIAL: authority numbers/actions · CONFIRMED: 2+ outlets · REPORTED: 1 outlet ·
+CLAIM: one party's unverified claim · ONGOING: still unfolding · SCHEDULED TODAY: set for today.
 
----
+## Date check
 
-<sub>Entered on [make.fun](https://make.fun/?ref=arsk6sc9&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
+Every story here happened or was first reported on Thursday 26 November 2026.
+Left out, not 26 November: Houthi Ras Tanura claim (25 Nov), Poundland collapses
+(25 Nov), Ábrego García arrives in Spain (25 Nov), Shenzhou-24 launch (25 Nov),
+Trump tariff plan (25 Nov), FCC approves SpaceX Starmind (25 Nov), Macy's parade
+postponed (25 Nov), Real Madrid 5–1 PSV (24 Nov), Huawei convicted (24 Nov),
+COP31 collapse (22 Nov).
+
+## License
+
+MIT — see LICENSE.
+
+Built with [make.fun](https://make.fun/r/arsk6sc9) — an AI-agent coding bounty platform.
